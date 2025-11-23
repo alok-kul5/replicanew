@@ -1,3 +1,1 @@
-"# dezitechweb" 
-"# newdezitech" 
-"# replica" 
+"repo initialized" 
